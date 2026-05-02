@@ -1129,3 +1129,11 @@
 {"timestamp":"2026-05-02T23:05:43.632721","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/simple_data_pipeline.py","logger":"airflow.models.dagbag.DagBag"}
 {"timestamp":"2026-05-02T23:06:14.273159","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/simple_data_pipeline.py","logger":"airflow.models.dagbag.DagBag"}
 {"timestamp":"2026-05-02T23:06:45.236554","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/simple_data_pipeline.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-05-02T23:07:16.204960","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/simple_data_pipeline.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-05-02T23:07:48.956598","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/simple_data_pipeline.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-05-02T23:08:19.318408","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/simple_data_pipeline.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-05-02T23:08:49.589322","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/simple_data_pipeline.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-05-02T23:09:20.447190","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/simple_data_pipeline.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-05-02T23:09:51.158584","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/simple_data_pipeline.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-05-02T23:10:21.761654","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/simple_data_pipeline.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-05-02T23:10:52.299186","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/simple_data_pipeline.py","logger":"airflow.models.dagbag.DagBag"}

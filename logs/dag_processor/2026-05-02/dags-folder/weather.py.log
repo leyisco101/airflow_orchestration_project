@@ -1120,3 +1120,12 @@
 {"timestamp":"2026-05-02T23:05:29.386373","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/weather.py","logger":"airflow.models.dagbag.DagBag"}
 {"timestamp":"2026-05-02T23:06:00.167288","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/weather.py","logger":"airflow.models.dagbag.DagBag"}
 {"timestamp":"2026-05-02T23:06:33.306452","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/weather.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-05-02T23:07:03.924182","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/weather.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-05-02T23:07:34.352145","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/weather.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-05-02T23:08:05.108694","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/weather.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-05-02T23:08:35.490706","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/weather.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-05-02T23:09:05.896416","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/weather.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-05-02T23:09:36.653567","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/weather.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-05-02T23:10:07.654165","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/weather.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-05-02T23:10:38.452778","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/weather.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-05-02T23:11:08.887164","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/weather.py","logger":"airflow.models.dagbag.DagBag"}

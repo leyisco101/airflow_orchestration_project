@@ -1135,3 +1135,12 @@
 {"timestamp":"2026-05-02T23:05:29.707747","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/commit_or_bounce/task.context.py","logger":"airflow.models.dagbag.DagBag"}
 {"timestamp":"2026-05-02T23:06:03.243831","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/commit_or_bounce/task.context.py","logger":"airflow.models.dagbag.DagBag"}
 {"timestamp":"2026-05-02T23:06:34.593813","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/commit_or_bounce/task.context.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-05-02T23:07:05.178981","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/commit_or_bounce/task.context.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-05-02T23:07:35.588753","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/commit_or_bounce/task.context.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-05-02T23:08:06.413927","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/commit_or_bounce/task.context.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-05-02T23:08:36.977062","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/commit_or_bounce/task.context.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-05-02T23:09:07.350946","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/commit_or_bounce/task.context.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-05-02T23:09:37.924014","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/commit_or_bounce/task.context.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-05-02T23:10:09.240651","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/commit_or_bounce/task.context.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-05-02T23:10:39.811469","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/commit_or_bounce/task.context.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-05-02T23:11:10.385162","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/commit_or_bounce/task.context.py","logger":"airflow.models.dagbag.DagBag"}
