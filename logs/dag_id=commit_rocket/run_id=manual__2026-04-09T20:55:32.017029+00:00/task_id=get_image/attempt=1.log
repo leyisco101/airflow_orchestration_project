@@ -1,0 +1,16 @@
+{"timestamp":"2026-04-09T20:55:41.724693","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2026-04-09T20:55:41.727477","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/commit_or_bounce/commit_rocket.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-04-09T20:55:41.960184","level":"warning","event":"Using Variable.get from `airflow.models` is deprecated.Please use `get` on Variable from sdk(`airflow.sdk.Variable`) instead","category":"DeprecationWarning","filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/models/variable.py","lineno":147,"logger":"py.warnings"}
+{"timestamp":"2026-04-09T20:55:42.025269Z","level":"info","event":"Found 10 image URLs to download","chan":"stdout","logger":"task"}
+{"timestamp":"2026-04-09T20:55:46.880877Z","level":"info","event":"Downloaded: falcon2520925_image_20221009234147.png","chan":"stdout","logger":"task"}
+{"timestamp":"2026-04-09T20:55:49.457069Z","level":"info","event":"Downloaded: smart_dragon_3__image_20240925074606.jpg","chan":"stdout","logger":"task"}
+{"timestamp":"2026-04-09T20:55:51.794282Z","level":"info","event":"Downloaded: falcon_9_image_20230807133459.jpeg","chan":"stdout","logger":"task"}
+{"timestamp":"2026-04-09T20:55:54.391399Z","level":"info","event":"Downloaded: zhongke-1a_image_20220912002218.png","chan":"stdout","logger":"task"}
+{"timestamp":"2026-04-09T20:55:56.243414Z","level":"info","event":"Downloaded: falcon2520925_image_20221009234147.png","chan":"stdout","logger":"task"}
+{"timestamp":"2026-04-09T20:55:58.058873Z","level":"info","event":"Downloaded: falcon2520925_image_20221009234147.png","chan":"stdout","logger":"task"}
+{"timestamp":"2026-04-09T20:56:01.002315Z","level":"info","event":"Downloaded: new_glenn_on_th_image_20251113164507.jpg","chan":"stdout","logger":"task"}
+{"timestamp":"2026-04-09T20:56:02.913241Z","level":"info","event":"Downloaded: falcon2520925_image_20221009234147.png","chan":"stdout","logger":"task"}
+{"timestamp":"2026-04-09T20:56:05.340507Z","level":"info","event":"Downloaded: falcon2520925_image_20221009234147.png","chan":"stdout","logger":"task"}
+{"timestamp":"2026-04-09T20:56:07.303446Z","level":"info","event":"Downloaded: electron_image_20190705175640.jpeg","chan":"stdout","logger":"task"}
+{"timestamp":"2026-04-09T20:56:07.304083Z","level":"info","event":"Download completed. Total images saved: 10","chan":"stdout","logger":"task"}
+{"timestamp":"2026-04-09T20:56:07.318916","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator"}

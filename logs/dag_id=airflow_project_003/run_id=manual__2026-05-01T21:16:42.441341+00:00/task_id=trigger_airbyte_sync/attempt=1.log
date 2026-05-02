@@ -1,0 +1,17 @@
+{"timestamp":"2026-05-01T21:17:41.630656","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2026-05-01T21:17:41.686515","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/commit_or_bounce/airflow_project120/beejan_ride.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-05-01T21:18:27.778289","level":"error","event":"Process timed out, PID: 550","logger":"airflow.utils.timeout.TimeoutPosix"}
+{"timestamp":"2026-05-01T21:19:15.517939Z","level":"error","event":"Exception ignored in: <function _collection_gced at 0x78a7fdc29300>","chan":"stderr","logger":"task"}
+{"timestamp":"2026-05-01T21:19:15.518470Z","level":"error","event":"Traceback (most recent call last):","chan":"stderr","logger":"task"}
+{"timestamp":"2026-05-01T21:19:15.519013Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/event/registry.py\", line 53, in _collection_gced","chan":"stderr","logger":"task"}
+{"timestamp":"2026-05-01T21:19:15.519516Z","level":"error","event":"    def _collection_gced(ref):","chan":"stderr","logger":"task"}
+{"timestamp":"2026-05-01T21:19:15.520019Z","level":"error","event":"","chan":"stderr","logger":"task"}
+{"timestamp":"2026-05-01T21:19:15.520420Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/timeout.py\", line 69, in handle_timeout","chan":"stderr","logger":"task"}
+{"timestamp":"2026-05-01T21:19:15.520729Z","level":"error","event":"    raise AirflowTaskTimeout(self.error_message)","chan":"stderr","logger":"task"}
+{"timestamp":"2026-05-01T21:19:15.521007Z","level":"error","event":"airflow.exceptions.AirflowTaskTimeout: DagBag import timeout for /opt/airflow/dags/commit_or_bounce/airflow_project120/beejan_ride.py after 30.0s.","chan":"stderr","logger":"task"}
+{"timestamp":"2026-05-01T21:19:15.521278Z","level":"error","event":"Please take a look at these docs to improve your DAG import time:","chan":"stderr","logger":"task"}
+{"timestamp":"2026-05-01T21:19:15.521568Z","level":"error","event":"* https://airflow.apache.org/docs/apache-airflow/3.0.6/best-practices.html#top-level-python-code","chan":"stderr","logger":"task"}
+{"timestamp":"2026-05-01T21:19:15.521864Z","level":"error","event":"* https://airflow.apache.org/docs/apache-airflow/3.0.6/best-practices.html#reducing-dag-complexity, PID: 550","chan":"stderr","logger":"task"}
+{"timestamp":"2026-05-01T21:19:45.597522","level":"warning","event":"Using Connection.get_connection_from_secrets from `airflow.models` is deprecated.Please use `get` on Connection from sdk(`airflow.sdk.Connection`) instead","category":"DeprecationWarning","filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/models/connection.py","lineno":471,"logger":"py.warnings"}
+{"timestamp":"2026-05-01T21:19:47.006237","level":"info","event":"Connection Retrieved 'airbyte_conn'","logger":"airflow.hooks.base"}
+{"timestamp":"2026-05-01T21:19:52.189344","level":"info","event":"Job 82353799 was submitted to Airbyte Server","logger":"airflow.task.operators.airflow.providers.airbyte.operators.airbyte.AirbyteTriggerSyncOperator"}
